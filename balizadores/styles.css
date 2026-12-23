@@ -1,0 +1,462 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f1f6fa;
+    color: #063369;
+    font: 16px system-ui,sans-serif;
+}
+
+header {
+    background: #063369;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px max(16px,calc((100vw - 1000px)/2));
+}
+
+header strong {
+    font-size: 1.3rem;
+}
+
+nav {
+    margin-left: auto;
+    display: flex;
+    gap: 6px;
+}
+
+button {
+    font: inherit;
+    font-weight: 650;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 16px;
+    background: #075da9;
+    color: white;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+nav button {
+    background: #244b64;
+    padding: 8px;
+}
+
+nav button[aria-pressed=true] {
+    background: white;
+    color: #063369;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 24px 16px;
+}
+
+h1 {
+    font-size: clamp(1.7rem,4vw,2.5rem);
+    margin: 8px 0 24px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.eyebrow {
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    font-size: .75rem;
+    font-weight: 700;
+    color: #39718e;
+}
+
+.cards,.layout {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 18px;
+}
+
+.panel,.course {
+    background: white;
+    border: 1px solid #dce7ef;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 4px 16px #06336909;
+}
+
+.course {
+    text-align: center;
+}
+
+.course button {
+    width: 100%;
+}
+
+.diagram,.course img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    margin: 0 auto 16px;
+}
+
+.field {
+    display: block;
+    margin: 14px 0;
+    font-weight: 600;
+}
+
+.field input {
+    display: block;
+    width: 100%;
+    font: inherit;
+    font-size: 1.3rem;
+    padding: 10px;
+    border: 1px solid #9db5c5;
+    border-radius: 8px;
+    margin-top: 6px;
+}
+
+.pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.cell {
+    padding: 14px 8px;
+    text-align: center;
+    border-radius: 10px;
+    background: #e6f2fa;
+}
+
+.pair:nth-child(even) .cell {
+    background: #d5e8f4;
+}
+
+.cell strong {
+    display: block;
+    font-size: clamp(1.5rem,5vw,2.2rem);
+    font-variant-numeric: tabular-nums;
+}
+
+.cell span {
+    font-size: .9rem;
+}
+
+.secondary {
+    background: #e2edf5;
+    color: #063369;
+}
+
+#warning {
+    color: #a34813;
+}
+
+
+[hidden] {
+    display: none!important;
+}
+
+@media(max-width:650px) {
+    .cards,.layout {
+        grid-template-columns: 1fr;
+    }
+    .diagram,.course img {
+        height: 190px;
+    }
+    .panel {
+        padding: 14px;
+    }
+}
+
+button:focus-visible,input:focus-visible {
+    outline: 3px solid #ff8500;
+    outline-offset: 2px;
+}
+
+.home-logo {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin: 0 auto 16px;
+}
+
+header img {
+    border-radius: 10px;
+}
+
+#home>.eyebrow,#home>h1 {
+    text-align: center;
+}
+
+body {
+    isolation: isolate;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: url(images/compass.svg) center 55% / min(85vw,720px) auto no-repeat;
+    opacity: .14;
+}
+
+nav button {
+    padding: 7px;
+    min-width: 48px;
+    display: grid;
+    place-items: center;
+    border: 2px solid transparent;
+}
+
+nav button img {
+    width: 34px;
+    height: 24px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+nav button[aria-pressed=true] {
+    border-color: #ff8500;
+    background: #fff;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1.12rem;
+    max-width: 640px;
+    margin: 0 auto 24px;
+    line-height: 1.5;
+}
+
+.choose {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.panel,.course {
+    background: #ffffffeb;
+}
+
+#home>h1 {
+    margin-bottom: 12px;
+}
+
+.guidance {
+    padding: 12px 14px;
+    background: #edf5fc;
+    border-left: 4px solid #075da9;
+    border-radius: 8px;
+    font-size: .94rem;
+    line-height: 1.5;
+}
+
+.guidance p {
+    margin: 0;
+}
+
+.guidance .rfev {
+    margin-top: 10px;
+    font-weight: 650;
+    color: #063369;
+}
+
+.cell {
+    background: #c9e5fa;
+    border: 1px solid #8ebce0;
+    padding: 14px 5px;
+}
+
+.pair:nth-child(even) .cell {
+    background: #91c0e8;
+    border-color: #629ac9;
+}
+
+.cell span {
+    display: block;
+    font-size: clamp(1.05rem,3vw,1.35rem);
+    font-weight: 850;
+    letter-spacing: .025em;
+    margin-bottom: 6px;
+}
+
+.cell strong {
+    font-size: clamp(1.35rem,4vw,2.2rem);
+}
+
+@media(max-width:420px) {
+    header {
+        gap: 7px;
+        padding: 10px;
+    }
+    header strong {
+        font-size: 1.1rem;
+    }
+    header>img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Cabecera común y estado de disponibilidad */
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.top-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 8px max(16px, calc((100vw - 1000px) / 2));
+    background: #e1edf8;
+    color: #063369;
+    font-size: .8rem;
+}
+
+#offline {
+    font-weight: 700;
+    color: #063369;
+}
+
+#offline[data-ready="true"] {
+    color: #166534;
+}
+
+/* Portada de herramientas y guía de señales */
+#landing h1 {
+    text-align: center;
+}
+.signal-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.signal-card img {
+    height: 170px;
+}
+.signal-images {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+.signal-flag {
+    width: min(140px, 42%);
+    height: 100px;
+    object-fit: contain;
+}
+.whistle {
+    width: 48px;
+    height: 36px;
+}
+.signal-copy {
+    white-space: pre-line;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Cabecera de las pantallas interiores y marcos de imágenes */
+.page-brand {
+    text-align: center;
+    margin: 16px 0 24px;
+}
+.page-brand h2 {
+    font-size: clamp(1.25rem, 3.5vw, 2rem);
+    margin: 0;
+}
+.course img, .diagram, .signal-flag, nav button img {
+    border: 0;
+    background: transparent;
+}
+.signal-sounds {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(4px, 2vw, 14px);
+    margin: 0 0 24px;
+}
+.signal-sounds .whistle {
+    width: min(64px, 17%);
+    height: auto;
+    object-fit: contain;
+    min-width: 0;
+}
+
+/* V12: banderas originales y etiquetas */
+#signals .choose, #signalDetail .choose { font-size: 1.2rem; text-align: center; }
+.card-flags { display:flex; align-items:center; justify-content:center; gap:8px; min-height:170px; }
+.flag-wrap { display:inline-flex; flex-direction:column; align-items:flex-end; width:min(140px,40%); min-width:0; }
+.flag-wrap img, .course .flag-wrap img { width:100%; height:100px; object-fit:contain; margin:0; border:0; background:transparent; }
+.flag-letter { font-weight:700; font-size:.9rem; }
+.flag-or { font-size:clamp(1.3rem,4vw,2.2rem); font-weight:800; }
+.ics-chart { display:block; width:100%; height:auto; }
+@media(min-width:700px) { #toolCards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+/* Diagramas de situación: tamaño natural, sin ampliación */
+.signal-situations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 720px;
+    margin: 0 auto 24px;
+    align-items: center;
+    justify-items: center;
+}
+.signal-situations.single {
+    grid-template-columns: minmax(0, 1fr);
+}
+.signal-situations img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    border: 0;
+    object-fit: contain;
+}
+
+/* V15: lista de material */
+#equipment .choose { text-align: center; }
+.equipment-status { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+#equipmentProgress { width:100%; accent-color:#075da9; margin:12px 0; }
+#equipmentList { display:grid; gap:8px; }
+#equipmentList label { display:flex; align-items:center; gap:12px; padding:14px; border-radius:10px; background:#edf5fc; cursor:pointer; }
+#equipmentList label:nth-child(odd) { background:#dcebf8; }
+#equipmentList input { width:22px; height:22px; flex:0 0 22px; accent-color:#075da9; margin:0; }
+#equipmentList input:checked + span { text-decoration:line-through; }
+
+/* V16: etiquetas largas de banderas, adaptables a pantallas estrechas. */
+.flag-letter { max-width:100%; text-align:right; overflow-wrap:anywhere; }
+.ics-chart { max-width:1055px; margin-inline:auto; }
+
+/* Acceso desde el portal de herramientas para regatas */
+html[lang=es] [data-lang=en], html[lang=en] [data-lang=es] { display:none!important; }
+.race-tools-install { max-width:820px; margin:0 auto 20px; padding:13px 15px; border:1px solid #dce7ef; border-radius:13px; background:#fff; text-align:left; }
+.race-tools-actions { display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px; }
+.race-tools-actions #install { margin:0; }
+.race-tools-return { color:#075da9; text-decoration:underline; font-weight:650; font-size:.95rem; padding:8px 0; }
+.race-tools-guide { margin-top:7px; }
+.race-tools-guide summary { cursor:pointer; color:#063369; font-weight:650; padding:8px 0; }
+.race-tools-guide .guide-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; margin-top:9px; }
+.race-tools-guide .guide-card { border:1px solid #dce7ef; border-radius:10px; padding:10px; color:#153c5c; }
+.race-tools-guide h3 { margin:0 0 8px; font-size:1rem; text-align:left; }
+.race-tools-guide ol { padding-left:1.25em; font-size:.92rem; margin:0; }
+.race-tools-guide li + li { margin-top:7px; }
+.race-tools-guide .guide-note { padding:10px; margin:10px 0 0; border-left:3px solid #075da9; background:#e2edf5; border-radius:0 8px 8px 0; font-size:.9rem; }
+@media(max-width:700px) { .race-tools-guide .guide-grid { grid-template-columns:1fr; } }
+@media(display-mode:standalone), (display-mode:fullscreen), (display-mode:window-controls-overlay) { .race-tools-install { display:none!important; } }
+@media print { .race-tools-install { display:none!important; } }

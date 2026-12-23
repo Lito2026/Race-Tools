@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+        <meta content="#063369" name="theme-color"/>
+        <meta content="yes" name="apple-mobile-web-app-capable"/>
+        <link href="images/icon-192.png" rel="icon"/>
+        <link href="manifest.json" rel="manifest"/>
+        <link href="images/icon-192.png" rel="apple-touch-icon"/>
+        <link href="styles.css" rel="stylesheet"/>
+        <title>
+            Balizadores
+        </title>
+        <script defer="" src="app.js">
+        </script>
+    </head>
+    <body>
+        <div class="topbar">
+            <header>
+                <img alt="" height="48" src="images/icon-192.png" width="48"/>
+                <strong data-t="brand">
+                    Balizadores
+                </strong>
+                <nav>
+                    <button aria-label="Español" id="es">
+                        <img alt="España" src="images/flag-es.svg"/>
+                    </button>
+                    <button aria-label="English" id="en">
+                        <img alt="United Kingdom" src="images/flag-en.svg"/>
+                    </button>
+                </nav>
+            </header>
+            <div class="top-status">
+                <span>© Angel Ruiz · V17</span>
+                <span id="offline" role="status">Disponible sin conexión*</span>
+            </div>
+        </div>
+        <main>
+            <section id="landing">
+                <img alt="Balizadores" class="home-logo" src="images/icon-512.png"/>
+                <h1 data-t="toolsTitle"></h1>
+                <h2 class="choose" data-t="whatDo"></h2>
+                <div class="race-tools-install" id="race-tools-install">
+        <div class="race-tools-actions"><button data-t="install" hidden="" id="install">
+            </button>
+          <a class="race-tools-return" href="../index.html"><span lang="es" data-lang="es">← Elegir otro rol</span><span lang="en" data-lang="en">← Choose another role</span></a>
+        </div>
+        <details class="race-tools-guide"><summary><span lang="es" data-lang="es">Cómo instalar esta aplicación</span><span lang="en" data-lang="en">How to install this app</span></summary>
+          <div class="guide-grid"><div class="guide-card"><h3><span lang="es" data-lang="es">Ordenador</span><span lang="en" data-lang="en">Desktop / laptop</span></h3><ol><li><span lang="es" data-lang="es">Abre la aplicación de tu rol con Chrome o Edge (Windows o Mac).</span><span lang="en" data-lang="en">Open your role’s app in Chrome or Edge (Windows or Mac).</span></li><li><span lang="es" data-lang="es">Pulsa <strong>Instalar aplicación</strong> si aparece, o utiliza el icono de instalación de la barra de direcciones. En Chrome también puedes abrir ⋮ → Enviar, guardar y compartir → Instalar página como aplicación; en Edge, busca «Aplicaciones».</span><span lang="en" data-lang="en">Select <strong>Install app</strong> if available, or use the install icon in the address bar. In Chrome, use ⋮ → Cast, save and share → Install page as app; in Edge, look under “Apps”.</span></li><li><span lang="es" data-lang="es">Confirma la instalación. En Safari para Mac (macOS Sonoma o posterior), usa Archivo → Añadir al Dock.</span><span lang="en" data-lang="en">Confirm installation. In Safari on macOS Sonoma or later, use File → Add to Dock.</span></li></ol></div><div class="guide-card"><h3><span lang="es" data-lang="es">iPhone / iPad (iOS / iPadOS)</span><span lang="en" data-lang="en">iPhone / iPad (iOS / iPadOS)</span></h3><ol><li><span lang="es" data-lang="es">Abre la aplicación de tu rol en <strong>Safari</strong>.</span><span lang="en" data-lang="en">Open your role’s app in <strong>Safari</strong>.</span></li><li><span lang="es" data-lang="es">Pulsa el botón de compartir (cuadrado con flecha hacia arriba). Puede estar dentro del menú de página.</span><span lang="en" data-lang="en">Tap Share (the square with an upward arrow). It may be in the page menu.</span></li><li><span lang="es" data-lang="es">Selecciona <strong>Añadir a pantalla de inicio</strong>. Si no aparece, busca en Editar acciones. Activa «Abrir como app web» si está disponible y pulsa Añadir.</span><span lang="en" data-lang="en">Choose <strong>Add to Home Screen</strong>. If it is missing, look under Edit Actions. Turn on “Open as Web App” if available and tap Add.</span></li></ol></div><div class="guide-card"><h3><span lang="es" data-lang="es">Android</span><span lang="en" data-lang="en">Android</span></h3><ol><li><span lang="es" data-lang="es">Abre la aplicación de tu rol en <strong>Chrome</strong>.</span><span lang="en" data-lang="en">Open your role’s app in <strong>Chrome</strong>.</span></li><li><span lang="es" data-lang="es">Pulsa <strong>Instalar aplicación</strong> si aparece. También puedes abrir el menú ⋮ → Instalar y crear acceso directo → Instalar. Según la versión, puede aparecer «Añadir a pantalla de inicio» o «Instalar aplicación».</span><span lang="en" data-lang="en">Tap <strong>Install app</strong> if available. You can also open the ⋮ menu → Install and create shortcut → Install. Depending on the version, look for “Add to home screen” or “Install app”.</span></li><li><span lang="es" data-lang="es">Confirma. El icono de la aplicación aparecerá en el dispositivo.</span><span lang="en" data-lang="en">Confirm. The app icon will appear on your device.</span></li></ol></div></div>
+          <p lang="es" data-lang="es" class="guide-note">Antes de desconectarte, abre la aplicación con Internet y espera a que indique «Disponible sin conexión». Jury puede tardar más porque incluye documentos.</p><p lang="en" data-lang="en" class="guide-note">Before going offline, open the app with an Internet connection and wait for “Available offline”. Jury may take longer because it includes documents.</p>
+        </details>
+      </div>
+                <div class="cards" id="toolCards"></div>
+            </section>
+            <section id="signals" hidden>
+                <button class="secondary" id="signalsBack" data-t="back"></button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 class="choose" data-t="signalTitle"></h1>
+                <div class="cards" id="signalCards"></div>
+            </section>
+            <section id="signalDetail" hidden>
+                <button class="secondary" id="detailBack" data-t="back"></button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 class="choose" id="detailTitle"></h1>
+                <div class="panel">
+                    <div class="signal-images" id="detailImages"></div>
+                    <div class="signal-sounds" id="detailSounds" hidden></div>
+                    <div class="signal-situations" id="detailSituations"></div>
+                    <div class="guidance signal-copy" id="detailText"></div>
+                </div>
+            </section>
+            <section id="equipment" hidden>
+                <button class="secondary" id="equipmentBack" data-t="back"></button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 class="choose" data-t="equipment"></h1>
+                <div class="panel equipment-panel">
+                    <div class="equipment-status">
+                        <span id="equipmentCount" role="status"></span>
+                        <button class="secondary" id="equipmentReset" data-t="equipmentReset"></button>
+                    </div>
+                    <progress id="equipmentProgress" max="12" value="0" aria-labelledby="equipmentCount"></progress>
+                    <div id="equipmentList"></div>
+                </div>
+            </section>
+            <section id="ics" hidden>
+                <button class="secondary" id="icsBack" data-t="back"></button>
+                <div class="page-brand"><img alt="" class="home-logo" src="images/icon-512.png"/><h2 data-t="tag"></h2></div>
+                <h1 class="choose" data-t="icsTitle"></h1>
+                <div class="panel"><a href="images/CIS-INTERCO.webp" target="_blank" rel="noopener"><img class="ics-chart" src="images/CIS-INTERCO.webp" alt="C.I.S. / I.C.S. — INTERCO"/></a></div>
+            </section>
+            <section id="home" hidden>
+                <button class="secondary" id="homeBack" data-t="back"></button>
+                <img alt="Balizadores" class="home-logo" height="120" src="images/icon-512.png" width="120"/>
+                <h1 data-t="tag">
+                </h1>
+                <p class="intro" data-t="intro">
+                </p>
+                <h2 class="choose" data-t="choose">
+                </h2>
+                <div class="cards" id="cards">
+                </div>
+            </section>
+            <section hidden="" id="calc">
+                <button class="secondary" data-t="back" id="back">
+                </button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 id="courseTitle">
+                </h1>
+                <div class="layout">
+                    <div class="panel">
+                        <img alt="" class="diagram" id="diagram"/>
+                        <div class="guidance">
+                            <p id="angleNote">
+                            </p>
+                            <p class="rfev" id="guidelines">
+                            </p>
+                        </div>
+                        <div id="fields">
+                        </div>
+                        <button class="secondary" data-t="reset" id="reset">
+                        </button>
+                    </div>
+                    <div class="panel">
+                        <h2 data-t="results">
+                        </h2>
+                        <p id="warning" role="status">
+                        </p>
+                        <div aria-live="polite" id="results">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+        </main>
+    </body>
+</html>

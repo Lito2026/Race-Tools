@@ -1,0 +1,65 @@
+HERRAMIENTAS PARA REGATAS / RACE MANAGEMENT TOOLS — V1
+© Angel Ruiz
+
+CONTENIDO
+---------
+index.html             Portada común: selector de rol y guías ES/EN
+app.js                 Selector de idioma
+styles.css             Estilo adaptable
+images/                Logo de la portada, rosa de los vientos y banderas
+balizadores/           Balizadores V17
+oficina-regatas/        Oficina de regatas V14
+jury/                  Jury V7 (incluye reglamentos, casos y demás documentos)
+
+PUBLICAR EN GITHUB PAGES
+-----------------------
+1. Descomprime este ZIP en una carpeta vacía.
+2. Crea un repositorio en GitHub (por ejemplo RaceTools).
+3. Sube el CONTENIDO de la carpeta descomprimida, incluyendo las cuatro
+   carpetas, index.html, app.js, styles.css y LEEME.txt, conservando las rutas.
+   No subas el ZIP como único archivo ni elimines las subcarpetas.
+   Los numerosos archivos de Jury se pueden subir por lotes o usando Git.
+4. En Settings > Pages, elige Deploy from a branch, main y / (root);
+   guarda y espera a que GitHub publique el sitio.
+5. Abre la dirección HTTPS que aparece en Pages. Distribuye esa dirección
+   común (sin añadir ninguna subcarpeta al final).
+6. Elige un rol. Instala desde la página de la aplicación concreta.
+   La portada común NO es la PWA que debe instalarse.
+   Puedes volver a la portada y elegir otra aplicación.
+
+PRUEBA RECOMENDADA
+--------------------
+Para una vista rápida de la portada, puedes abrir index.html.
+Para comprobar instalación, caché y modo sin conexión, usa el sitio publicado
+por HTTPS o un servidor local en localhost. Abrir file:// no activa las PWA.
+
+En cada aplicación, con conexión, espera al texto "Disponible sin conexión".
+Jury contiene muchos documentos: la descarga inicial puede tardar.
+Después, abre la aplicación instalada sin conexión y verifica su uso.
+No se garantiza una descarga inicial sin Internet ni que el sistema operativo
+no elimine los datos o la caché si falta espacio de almacenamiento.
+Las funciones que requieren acceso a Internet, como compartir por WhatsApp
+o acceder a recursos externos, siguen dependiendo de la conectividad.
+
+INTEGRACIÓN
+-----------
+Las tres aplicaciones mantienen sus herramientas, iconos, formularios,
+documentos, idiomas y mecanismos de almacenamiento local originales.
+Cada manifest usa como identidad su start_url propia; esta URL es distinta
+en cada subcarpeta y debe mantenerse estable en futuras actualizaciones.
+Cada service worker se limita a su carpeta y usa una caché propia por ruta.
+Los cambios de futuras versiones se deben hacer únicamente en la carpeta
+de la aplicación correspondiente, incrementando la versión de su caché;
+Jury comprueba ese mismo nombre de caché en app.js.
+
+Los datos ya guardados en instalaciones anteriores NO se han trasladado.
+No desinstales una PWA anterior ni borres sus datos antes de verificar
+si las anotaciones aparecen en la nueva y guardar los documentos necesarios.
+La disponibilidad de datos previos depende del origen de la web, navegador,
+sistema operativo y si el almacenamiento se separa entre instalaciones.
+La portada usa el nombre propuesto y no instala nada sin confirmación.
+
+Referencias de instalación:
+https://support.google.com/chrome/answer/9658361
+https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios
+https://support.apple.com/es-es/104996

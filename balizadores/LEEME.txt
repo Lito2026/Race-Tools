@@ -1,0 +1,28 @@
+BALIZADORES V17 – Inglés náutico
+Descomprime el ZIP conservando la carpeta images y su contenido. Para probar los cálculos abre index.html. Para instalar y usar sin conexión publica la carpeta completa en un servidor HTTPS (o prueba localmente con python -m http.server 8000 y http://localhost:8000).
+Android/Chrome: menú > Instalar aplicación. iPhone/iPad: Safari > Compartir > Añadir a pantalla de inicio. Ordenador: Chrome/Edge > Instalar aplicación.
+Abre la aplicación una vez con conexión para que se guarden todos los recursos. Los cálculos reproducen las dos hojas de recorridos del Excel, incluyendo su convención de 360 grados. Los ángulos deben sumar 180 grados. La hoja DATOS no se ofrece como tercera modalidad.
+
+El asterisco junto a Disponible sin conexión indica que todavía no se ha confirmado la preparación de la caché.
+
+Recorrido trapezoidal: se añaden los rumbos de puerta, viento +90° y -90°, normalizados a 360° en lugar de 0°.
+
+V9: nueva portada y guía bilingüe de cinco señales.
+Las explicaciones proceden del usuario; no constituyen una verificación del reglamento.
+Los cinco silbatos representan sonidos repetidos, no un número reglamentario fijo.
+
+V12: PIN a RC (+90°) y RC a PIN (-90°) en ambos recorridos; cabeceras, marcos y nueva imagen de silbato en fila independiente.
+
+V12: regla 42, banderas originales y lámina vectorial local INTERCO. Referencia de diseños: https://www.govinfo.gov/content/pkg/GOVPUB-D5_300-PURL-LPS73101/pdf/GOVPUB-D5_300-PURL-LPS73101.pdf
+
+V12: imágenes nuevas, párrafos separados por una línea en blanco y recursos antiguos eliminados.
+
+V13: once diagramas de situación en las seis pantallas de señales, disponibles sin conexión.
+
+V14: los diagramas de situación se muestran a su tamaño natural o reducido, nunca ampliado.
+
+V15: nueva imagen de aviso, lista bilingüe interactiva de material y aclaración de la pizarra en el cambio de recorrido.
+
+V16: nueva lámina INTERCO, nombres completos de banderas y papel y lápiz en la lista de 12 elementos.
+
+V17: nuevo icono de Balizadores en tamaños 192 y 512 px.
