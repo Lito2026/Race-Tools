@@ -1,0 +1,24 @@
+JURY V7 — Herramientas para el juez de regatas. Base: Oficina de regatas V13.
+Descomprime el ZIP y publica la carpeta completa en una ruta independiente de Oficina de regatas y Balizadores, mediante HTTPS. Para probar localmente: python -m http.server 8000 y http://localhost:8000. Abre una vez con conexión para preparar la caché. Los textos de señales son los facilitados por el usuario, no una revisión reglamentaria.
+
+V10: plantillas incrustadas y salida de impresión directa mediante canvas.
+
+V11: nuevo orden del menú, imágenes B con reloj y CIS, identificación bilingüe de banderas.
+
+V12: nueva imagen C.I.S. / I.C.S. - INTERCO.
+
+V13: Imprimir en móviles abre el menú nativo para el PDF. En iOS seleccionar Imprimir; en Android, si no aparece, abrir el PDF descargado en un visor y seleccionar Imprimir.
+
+Jury V1: nuevo nombre, título e icono. Se conservan las cuatro opciones y las funcionalidades de Oficina de regatas V13. No incluye Balizar.
+
+Jury V2: nuevo menú Documentos / Documents con cinco PDF originales, portadas según idioma y enlace al RRV integrado (requiere internet).
+
+Jury V3: títulos ingleses corregidos y nuevo visor sin PDF.js. Los documentos se muestran como imágenes de cada página, manteniendo los PDF originales intactos. Es imprescindible conservar la carpeta pages junto a las demás. El visor funciona también abriendo index.html tras descomprimir todo el ZIP. En GitHub Pages, sube TODOS los archivos incluidos y abre la aplicación con conexión hasta que indique Disponible sin conexión sin asterisco; entonces se habrán guardado las 919 páginas. Esta preparación puede tardar varios minutos.
+
+Jury V4: Regla 42 / Rule 42, anotaciones con listas de las plantillas Excel, guardado local automático y reinicio con doble confirmación. Pen Nº cuenta cada aparición del número de vela, sin distinguir clase, tal como en el Excel. Cada anotación ocupa una fila de informe para conservar prueba y tramo; se coloca acción y nota en la columna de PEN Nº e interpretación en la contigua. Si hay una cuarta o posterior penalización, se crea una hoja adicional identificada con ese número. Fecha/hora del dispositivo en cada exportación. La plantilla Word suministrada se usa como fondo y las filas ajustan su altura al contenido. Imprimir/PDF/WhatsApp reutilizan el informe; en móviles se abre el menú nativo de compartir, y si no se admite compartir archivos se descarga para adjuntar manualmente. Las anotaciones se guardan en localStorage del dispositivo y navegador; borrar los datos del sitio o cambiar de origen elimina/impide el acceso a ese almacenamiento.
+
+Jury V5: acceso directo desde portada a Anotaciones y publicar informe RRV 42 / Annotations and publication of RRS 42 report, manteniendo la imagen RRS-42. Clase, nº de vela, área, nombre y firma se convierten automáticamente a mayúsculas, incluso los datos guardados previamente. Las anotaciones existentes se conservan.
+
+Jury V6: se elimina el acceso a señales en el mástil y se reordena la portada. Nueva sección Protestas / Protests: Programa de Audiencias / Hearing Schedule y Resoluciones / Decisions, en español e inglés, con imágenes suministradas y formularios editables. Ambos informes conservan las cabeceras, dimensiones A4 horizontal y estructura de las plantillas Word; las filas tienen altura variable para evitar cortar información y se añaden páginas cuando es necesario. Se retiran los datos de ejemplo del programa de audiencias. Imprimir, PDF y WhatsApp funcionan como en Regla 42.
+
+Jury V7: imágenes de Audiencias y Resoluciones actualizadas; eliminados los recursos de la sección de señales que ya no se usa y las imágenes sustituidas. Audiencias y Resoluciones guardan por separado los datos en localStorage, incluidos fecha, hora y nº de hoja, al editar o añadir filas. Reiniciar requiere dos confirmaciones, y sólo afecta al formulario abierto. Se conserva el almacenamiento de Regla 42. Borrar los datos del sitio en el navegador también puede borrar las anotaciones.
