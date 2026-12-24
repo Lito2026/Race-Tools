@@ -1,4 +1,4 @@
-JURY V7 — Herramientas para el juez de regatas. Base: Oficina de regatas V13.
+JURY V8 — Herramientas para el juez de regatas. Base: Oficina de regatas V13.
 Descomprime el ZIP y publica la carpeta completa en una ruta independiente de Oficina de regatas y Balizadores, mediante HTTPS. Para probar localmente: python -m http.server 8000 y http://localhost:8000. Abre una vez con conexión para preparar la caché. Los textos de señales son los facilitados por el usuario, no una revisión reglamentaria.
 
 V10: plantillas incrustadas y salida de impresión directa mediante canvas.
@@ -22,3 +22,5 @@ Jury V5: acceso directo desde portada a Anotaciones y publicar informe RRV 42 / 
 Jury V6: se elimina el acceso a señales en el mástil y se reordena la portada. Nueva sección Protestas / Protests: Programa de Audiencias / Hearing Schedule y Resoluciones / Decisions, en español e inglés, con imágenes suministradas y formularios editables. Ambos informes conservan las cabeceras, dimensiones A4 horizontal y estructura de las plantillas Word; las filas tienen altura variable para evitar cortar información y se añaden páginas cuando es necesario. Se retiran los datos de ejemplo del programa de audiencias. Imprimir, PDF y WhatsApp funcionan como en Regla 42.
 
 Jury V7: imágenes de Audiencias y Resoluciones actualizadas; eliminados los recursos de la sección de señales que ya no se usa y las imágenes sustituidas. Audiencias y Resoluciones guardan por separado los datos en localStorage, incluidos fecha, hora y nº de hoja, al editar o añadir filas. Reiniciar requiere dos confirmaciones, y sólo afecta al formulario abierto. Se conserva el almacenamiento de Regla 42. Borrar los datos del sitio en el navegador también puede borrar las anotaciones.
+
+Jury V8: sustituido el logotipo RFEV (images/rfev.webp) por el nuevo original facilitado. Actualizada la versión de la caché; el almacenamiento local de los formularios se conserva.

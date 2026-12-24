@@ -203,10 +203,10 @@ if (typeof document !== 'undefined') {
         // En una actualización desde V1 no anunciar disponibilidad hasta que
         // el nuevo trabajador haya instalado los PDF y el visor.
         const confirmOffline = async () => {
-            const integratedCache = 'race-tools:' + new URL('./', location.href).href + ':jury-v7-1-portal1';
+            const integratedCache = 'race-tools:' + new URL('./', location.href).href + ':jury-v8-1-portal1';
             if (!(await caches.has(integratedCache))) return;
             const cache = await caches.open(integratedCache);
-            const required = ['./reader.js?v=3','./pages/catalog.js','./offline-ready-v7','./rule42.js?v=5','./rule42-data.js','./jury-protests.js?v=7','./jury-protests-data.js',
+            const required = ['./reader.js?v=3','./pages/catalog.js','./offline-ready-v8','./rule42.js?v=5','./rule42-data.js','./jury-protests.js?v=8','./jury-protests-data.js',
                 ...new Set(documentsList.flatMap(d => [d.es.pdf,d.en.pdf].filter(Boolean).map(f => './documents/' + f)))];
             if ((await Promise.all(required.map(f => cache.match(f)))).every(Boolean)) {
                 $('offline').dataset.ready = 'true';

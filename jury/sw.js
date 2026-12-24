@@ -1,12 +1,12 @@
-// Cache de la versión V7. Los bloques de páginas se descargan en grupos pequeños.
+// Cache de la versión V8. Los bloques de páginas se descargan en grupos pequeños.
 const CACHE_PREFIX = 'race-tools:' + self.registration.scope + ':';
-const CACHE = CACHE_PREFIX + 'jury-v7-1-portal1';
+const CACHE = CACHE_PREFIX + 'jury-v8-1-portal1';
 const FILES = [
   "./",
   "./index.html",
-  "./styles.css?v=7",
-  "./app.js?v=7",
-  "./jury-protests.js?v=7",
+  "./styles.css?v=8",
+  "./app.js?v=8",
+  "./jury-protests.js?v=8",
   "./jury-protests-data.js",
   "./images/B-protests.webp",
   "./images/Logo_Audiencias-2.webp",
@@ -91,9 +91,9 @@ const FILES = [
 ];
 self.addEventListener('install', e => e.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.delete('./offline-ready-v7');
+    await cache.delete('./offline-ready-v8');
     for (let i=0; i<FILES.length; i+=5) await cache.addAll(FILES.slice(i,i+5));
-    await cache.put('./offline-ready-v7', new Response('ready'));
+    await cache.put('./offline-ready-v8', new Response('ready'));
     await self.skipWaiting();
 })()));
 self.addEventListener('activate', e => e.waitUntil((async () => {
