@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+        <meta content="#063369" name="theme-color"/>
+        <meta content="yes" name="apple-mobile-web-app-capable"/>
+        <link href="images/icon-192.png" rel="icon"/>
+        <link href="manifest.json" rel="manifest"/>
+        <link href="images/icon-192.png" rel="apple-touch-icon"/>
+        <link href="styles.css" rel="stylesheet"/>
+        <title>
+            Oficina de regatas
+        </title>
+        <script defer="" src="app.js">
+        </script>
+    <script defer src="notice.js?v=15"></script></head>
+    <body>
+        <div class="topbar">
+            <header>
+                <img alt="" height="48" src="images/icon-192.png" width="48"/>
+                <strong data-t="brand">
+                    Oficina de regatas
+                </strong>
+                <nav>
+                    <button aria-label="Español" id="es">
+                        <img alt="España" src="images/flag-es.svg"/>
+                    </button>
+                    <button aria-label="English" id="en">
+                        <img alt="United Kingdom" src="images/flag-en.svg"/>
+                    </button>
+                </nav>
+            </header>
+            <div class="top-status">
+                <span>© Angel Ruiz · V15</span>
+                <span id="offline" role="status">Disponible sin conexión*</span>
+            </div>
+        </div>
+        <main>
+            <section id="landing">
+                <img alt="Oficina de regatas" class="home-logo" src="images/icon-512.png"/>
+                <h1 data-t="toolsTitle"></h1>
+                <h2 class="choose" data-t="whatDo"></h2>
+                <div class="race-tools-install" id="race-tools-install">
+        <div class="race-tools-actions"><button data-t="install" hidden="" id="install">
+            </button>
+          <a class="race-tools-return" href="../index.html"><span lang="es" data-lang="es">← Elegir otro rol</span><span lang="en" data-lang="en">← Choose another role</span></a>
+        </div>
+        <details class="race-tools-guide"><summary><span lang="es" data-lang="es">Cómo instalar esta aplicación</span><span lang="en" data-lang="en">How to install this app</span></summary>
+          <div class="guide-grid"><div class="guide-card"><h3><span lang="es" data-lang="es">Ordenador</span><span lang="en" data-lang="en">Desktop / laptop</span></h3><ol><li><span lang="es" data-lang="es">Abre la aplicación de tu rol con Chrome o Edge (Windows o Mac).</span><span lang="en" data-lang="en">Open your role’s app in Chrome or Edge (Windows or Mac).</span></li><li><span lang="es" data-lang="es">Pulsa <strong>Instalar aplicación</strong> si aparece, o utiliza el icono de instalación de la barra de direcciones. En Chrome también puedes abrir ⋮ → Enviar, guardar y compartir → Instalar página como aplicación; en Edge, busca «Aplicaciones».</span><span lang="en" data-lang="en">Select <strong>Install app</strong> if available, or use the install icon in the address bar. In Chrome, use ⋮ → Cast, save and share → Install page as app; in Edge, look under “Apps”.</span></li><li><span lang="es" data-lang="es">Confirma la instalación. En Safari para Mac (macOS Sonoma o posterior), usa Archivo → Añadir al Dock.</span><span lang="en" data-lang="en">Confirm installation. In Safari on macOS Sonoma or later, use File → Add to Dock.</span></li></ol></div><div class="guide-card"><h3><span lang="es" data-lang="es">iPhone / iPad (iOS / iPadOS)</span><span lang="en" data-lang="en">iPhone / iPad (iOS / iPadOS)</span></h3><ol><li><span lang="es" data-lang="es">Abre la aplicación de tu rol en <strong>Safari</strong>.</span><span lang="en" data-lang="en">Open your role’s app in <strong>Safari</strong>.</span></li><li><span lang="es" data-lang="es">Pulsa el botón de compartir (cuadrado con flecha hacia arriba). Puede estar dentro del menú de página.</span><span lang="en" data-lang="en">Tap Share (the square with an upward arrow). It may be in the page menu.</span></li><li><span lang="es" data-lang="es">Selecciona <strong>Añadir a pantalla de inicio</strong>. Si no aparece, busca en Editar acciones. Activa «Abrir como app web» si está disponible y pulsa Añadir.</span><span lang="en" data-lang="en">Choose <strong>Add to Home Screen</strong>. If it is missing, look under Edit Actions. Turn on “Open as Web App” if available and tap Add.</span></li></ol></div><div class="guide-card"><h3><span lang="es" data-lang="es">Android</span><span lang="en" data-lang="en">Android</span></h3><ol><li><span lang="es" data-lang="es">Abre la aplicación de tu rol en <strong>Chrome</strong>.</span><span lang="en" data-lang="en">Open your role’s app in <strong>Chrome</strong>.</span></li><li><span lang="es" data-lang="es">Pulsa <strong>Instalar aplicación</strong> si aparece. También puedes abrir el menú ⋮ → Instalar y crear acceso directo → Instalar. Según la versión, puede aparecer «Añadir a pantalla de inicio» o «Instalar aplicación».</span><span lang="en" data-lang="en">Tap <strong>Install app</strong> if available. You can also open the ⋮ menu → Install and create shortcut → Install. Depending on the version, look for “Add to home screen” or “Install app”.</span></li><li><span lang="es" data-lang="es">Confirma. El icono de la aplicación aparecerá en el dispositivo.</span><span lang="en" data-lang="en">Confirm. The app icon will appear on your device.</span></li></ol></div></div>
+          <p lang="es" data-lang="es" class="guide-note">Antes de desconectarte, abre la aplicación con Internet y espera a que indique «Disponible sin conexión». Jury puede tardar más porque incluye documentos.</p><p lang="en" data-lang="en" class="guide-note">Before going offline, open the app with an Internet connection and wait for “Available offline”. Jury may take longer because it includes documents.</p>
+        </details>
+      </div>
+                <div class="cards" id="toolCards"></div>
+            </section>
+            <section id="signals" hidden>
+                <button class="secondary" id="signalsBack" data-t="back"></button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 class="choose" data-t="signalTitle"></h1>
+                <div class="cards" id="signalCards"></div>
+            </section>
+            <section id="signalDetail" hidden>
+                <button class="secondary" id="detailBack" data-t="back"></button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 class="choose" id="detailTitle"></h1>
+                <div class="panel">
+                    <div class="signal-images" id="detailImages"></div>
+                    <div class="signal-sounds" id="detailSounds" hidden></div>
+                    <div class="signal-situations" id="detailSituations"></div>
+                    <div class="guidance signal-copy" id="detailText"></div>
+                </div>
+            </section>
+            
+            <section id="ics" hidden>
+                <button class="secondary" id="icsBack" data-t="back"></button>
+                <div class="page-brand"><img alt="" class="home-logo" src="images/icon-512.png"/><h2 data-t="tag"></h2></div>
+                <h1 class="choose" data-t="icsTitle"></h1>
+                <div class="panel"><a href="images/CIS.webp" target="_blank" rel="noopener"><img class="ics-chart" src="images/CIS.webp" alt="C.I.S. / I.C.S. — INTERCO"/></a></div>
+            </section>
+            
+            
+            <section id="notice" hidden><button class="secondary" id="noticeBack" data-t="back"></button><div class="page-brand"><img class="home-logo" src="images/icon-512.png" alt=""><h2 data-t="tag"></h2></div><h1 class="choose" data-t="noticeTitle"></h1><div class="panel"><div class="notice-form"><h2>Aviso<br><i>Notice</i></h2><label class="notice-date">Fecha / Date<input id="notice-date" type="date" maxlength="100"></label><label class="notice-time">Hora / Time<input id="notice-time" type="time" maxlength="100"></label><label class="notice-number">Número / Number<input id="notice-number" type="text" maxlength="100"></label><label class="notice-from">De / From<input id="notice-from" type="text" maxlength="100"></label><label class="notice-to">A / To<input id="notice-to" type="text" maxlength="100"></label><label class="notice-body">Texto del aviso / Notice text<textarea id="notice-body" rows="14"></textarea></label><label class="notice-name">Nombre / Name<input id="notice-name" type="text" maxlength="100"></label><label class="notice-signature">Firma / Signature<input id="notice-signature" type="text" maxlength="100"></label></div><div class="notice-actions"><button id="notice-print" data-t="noticePrint"></button><button id="notice-save" data-t="noticeSave"></button><button id="notice-share" data-t="noticeShare"></button></div></div></section><section id="protest" hidden><button class="secondary" id="protestBack" data-t="back"></button><div class="page-brand"><img class="home-logo" src="images/icon-512.png" alt=""><h2 data-t="tag"></h2></div><h1 class="choose" data-t="protestTitle"></h1><div class="panel"><div class="notice-form protest-form"><h2 id="protest-heading"></h2><label class="protest-date"><span id="protest-label-date"></span><input id="protest-date" type="date" maxlength="100"></label><label class="protest-time"><span id="protest-label-time"></span><input id="protest-time" type="time" maxlength="100"></label><label class="protest-class"><span id="protest-label-class"></span><input id="protest-class" type="text" maxlength="100"></label><label class="protest-race"><span id="protest-label-race"></span><input id="protest-race" type="text" maxlength="100"></label><label class="protest-limit"><span id="protest-label-limit"></span><input id="protest-limit" type="time" maxlength="100"></label><label class="protest-name"><span id="protest-label-name"></span><input id="protest-name" type="text" maxlength="100"></label><label class="protest-signature"><span id="protest-label-signature"></span><input id="protest-signature" type="text" maxlength="100"></label></div><div class="notice-actions"><button id="protest-print" data-t="noticePrint"></button><button id="protest-save" data-t="noticeSave"></button><button id="protest-share" data-t="noticeShare"></button></div></div></section>
+                    <section id="ocs" hidden>
+                <button class="secondary" id="ocsBack" data-t="back"></button>
+                <div class="page-brand"><img class="home-logo" src="images/icon-512.png" alt=""><h2 data-t="tag"></h2></div>
+                <h1 class="choose" data-t="ocsTitle"></h1>
+                <div class="panel">
+                  <div class="notice-form ocs-form">
+                    <h2>OCS – UFD – BFD</h2>
+                    <label class="ocs-meta"><span data-t="ocsDate"></span><input id="ocs-date" type="date"></label>
+                    <label class="ocs-meta"><span data-t="ocsArea"></span><input id="ocs-area" type="text"></label>
+                    <label class="ocs-meta"><span data-t="ocsRace"></span><input id="ocs-race" type="text"></label>
+                    <p class="ocs-scroll" data-t="ocsScroll"></p>
+                    <div class="ocs-table-wrap">
+                      <table class="ocs-table">
+                        <thead><tr><th scope="col" data-t="ocsClass"></th><th scope="col" data-t="ocsRace"></th><th scope="col">OCS</th><th scope="col">UFD</th><th scope="col" data-t="ocsBFD"></th><th scope="col" data-t="ocsPosting"></th></tr></thead>
+                        <tbody id="ocs-rows"></tbody>
+                      </table>
+                    </div>
+                    <button id="ocs-add" type="button" class="secondary" data-t="ocsAdd"></button>
+                    <label class="ocs-footer"><span data-t="ocsName"></span><input id="ocs-name" type="text"></label>
+                    <label class="ocs-footer"><span data-t="ocsSignature"></span><input id="ocs-signature" type="text"></label>
+                  </div>
+                  <div class="notice-actions">
+                    <button id="ocs-print" data-t="noticePrint"></button>
+                    <button id="ocs-save" data-t="noticeSave"></button>
+                    <button id="ocs-share" data-t="noticeShare"></button>
+                    <button id="ocs-reset" class="secondary" data-t="ocsReset"></button>
+                  </div>
+                </div>
+            </section>
+        </main>
+    <div id="notice-print-area"></div></body>
+</html>
